@@ -1,0 +1,7 @@
+{
+  "name": "Luxe Salon AR: AI Hairstyler",
+  "description": "Professional-grade virtual hairstyle try-on app using real-time face tracking and Gemini AI for photo-realistic transformations.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
